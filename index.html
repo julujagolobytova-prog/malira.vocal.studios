@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malira.Vocal.Studios - Професійні уроки вокалу та гри на фортепіано від Ірини Маланюк</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --pudra: #F5E9E2;
+    --beige: #FAF7F3;
+    --brown: #5C4033;
+    --accent: #E08E79;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--beige);
+    color: var(--brown);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--brown);
+}
+
+a { color: var(--accent); transition: 0.3s; }
+a:hover { color: var(--brown); }
+
+.gradient-bg { background: linear-gradient(135deg, var(--beige) 0%, var(--pudra) 50%, var(--white) 100%); }
+.hero-pattern { background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23E08E79' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+
+.card-hover {
+    background: var(--white);
+    border: 1px solid var(--pudra);
+    border-radius: 1rem;
+    padding: 2rem;
+    transition: all 0.3s;
+    color: var(--brown);
+}
+.card-hover:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(224,142,121,0.2); }
+
+.pulse-button {
+    background: var(--accent);
+    color: var(--white);
+    padding: 1rem 2rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.pulse-button:hover { background: var(--brown); }
+
+.discount-badge {
+    background: var(--accent);
+    color: var(--white);
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+footer { background: var(--pudra); color: var(--brown); }
+footer a { color: var(--accent); }
+footer a:hover { color: var(--brown); }
+
+/* Мобільна адаптивність */
+@media (max-width: 768px) {
+    .hero-title { font-size: 2.5rem; }
+    .hero-subtitle { font-size: 1.25rem; }
+}
+
+html { scroll-behavior: smooth; }
+</style>
+</head>
+<body class="min-h-full">
+
+<!-- Навігація -->
+  <header class="gradient-bg hero-pattern sticky top-0 z-50 backdrop-blur-sm">
+    <nav class="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <a href="#">
+          <img src="https://i.ibb.co/nNXQQx4S/496844294-17857191363423922-293566078159361190-n.jpg" 
+               alt="Malira Vocal Studios Logo" 
+               class="w-12 h-12 rounded-full shadow-lg object-cover">
+        </a>
+        <span class="text-lg sm:text-xl font-semibold text-brown">Malira.Vocal.Studios</span>
+      </div>
+
+      <!-- Навігація ПК -->
+      <div class="hidden lg:flex space-x-6 font-semibold">
+        <a href="#about" class="text-brown hover:text-brown/80 transition-colors px-3 py-2 rounded-md hover:bg-brown/10">Про студію</a>
+        <a href="#formats" class="text-brown hover:text-brown/80 transition-colors px-3 py-2 rounded-md hover:bg-brown/10 active-link">Переваги</a>
+        <a href="#instructor" class="text-brown hover:text-brown/80 transition-colors px-3 py-2 rounded-md hover:bg-brown/10">Викладач</a>
+        <a href="#gift" class="text-brown hover:text-brown/80 transition-colors px-3 py-2 rounded-md hover:bg-brown/10">Сертифікати</a>
+        <a href="#pricing" class="text-brown hover:text-brown/80 transition-colors px-3 py-2 rounded-md hover:bg-brown/10">Прайс</a>
+        <a href="#contact" class="text-brown hover:text-brown/80 transition-colors px-3 py-2 rounded-md hover:bg-brown/10">Контакти</a>
+      </div>
+
+      <!-- Мобільне меню кнопка -->
+      <button id="mobile-menu-button" class="lg:hidden p-2 text-brown">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+      </nav>
+
+      <!-- Мобільне меню -->
+      <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4">
+      <div class="flex flex-col space-y-2 px-4">
+        <a href="#about" class="py-2">Про студію</a>
+        <a href="#formats-mobile" class="py-2 active-link">Переваги</a>
+        <a href="#instructor" class="py-2">Викладач</a>
+        <a href="#gift" class="py-2">Подарункові сертифікати</a>
+        <a href="#pricing" class="py-2">Прайс</a>
+        <a href="#contact" class="py-2">Контакти</a>
+      </div>
+      </div>
+  </header>
+
+  <!-- Плаваюча кнопка "Записатися" для ПК і мобільних -->
+  <div class="fixed right-4 bottom-1/4 z-50">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScjrsLFp9Ksm85p1scgDaxnYfxTanrbK6-YGL0DvCKW2hMRDQ/viewform?usp=publish-editor" target="_blank" 
+       class="hidden lg:inline-block bg-[#A9745B] text-white font-semibold px-6 py-3 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105 hover:bg-[#8c5e48]">
+      Записатися
+    </a>
+
+    <!-- Мобільна версія кнопки -->
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScjrsLFp9Ksm85p1scgDaxnYfxTanrbK6-YGL0DvCKW2hMRDQ/viewform?usp=publish-editor" target="_blank" 
+       class="lg:hidden inline-block border-2 border-[#C49B7D] bg-[#C49B7D] text-white font-semibold px-5 py-3 rounded-full shadow-lg transition-all duration-300 transform hover:bg-[#B08565] hover:scale-105">
+      Записатися
+    </a>
+  </div>
+
+    <!-- Головна секція -->
+    <section class="relative w-full h-screen flex items-center justify-center text-center text-white">
+      <!-- Фонове зображення -->
+      <div class="absolute inset-0">
+        <img src="https://i.ibb.co/x8MvGpfk/photo-2025-10-31-20-00-21.jpg" 
+             alt="Malira Vocal Studios Background" 
+             class="w-full h-full object-cover brightness-75">
+      </div>
+
+      <!-- Текстовий блок поверх фото -->
+      <div class="relative z-10 bg-black/40 backdrop-blur-sm px-6 py-10 rounded-xl max-w-3xl mx-auto">
+        <h1 class="hero-title text-5xl sm:text-6xl font-bold mb-4 leading-tight text-white">
+          Розкрий свій голос з <span class="block sm:inline text-[#E08E79]">Malira.Vocal.Studios</span>
+        </h1>
+        <p class="hero-subtitle text-2xl sm:text-3xl mb-6 text-white">
+          Професійні уроки вокалу та гри на фортепіано
+        </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-6">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScjrsLFp9Ksm85p1scgDaxnYfxTanrbK6-YGL0DvCKW2hMRDQ/viewform?usp=publish-editor" 
+           target="_blank" 
+           class="pulse-button bg-[#E08E79] hover:bg-[#5C4033] text-white px-6 py-3 rounded-full font-semibold transition text-base sm:text-lg">
+          Записатися на пробний урок
+        </a>
+      </div>
+      <p class="text-xs sm:text-sm text-gray-200">⚡️ Форма відкриється в новому вікні</p>
+
+
+      <!-- Адаптивні стилі для мобільних -->
+      <style>
+        @media (max-width: 640px) {
+          /* Зробити текстовий блок більш контрастним і трохи більшим для мобільних */
+          #instructor .relative.z-10 {
+            padding: 12px 16px;
+            backdrop-filter: blur(6px);
+          }
+          .hero-title {
+            font-size: 2.5rem; /* Зменшити заголовок */
+          }
+          .hero-subtitle {
+            font-size: 1.5rem; /* Зменшити підзаголовок */
+          }
+          .discount-badge {
+            font-size: 0.875rem;
+            padding: 0.5rem 1rem;
+          }
+          .pulse-button {
+            font-size: 0.875rem;
+            padding: 0.5rem 1rem;
+          }
+        }
+      </style>
+    </section>
+
+<!-- About -->
+    <!-- Секція Про студію -->
+    <section id="about" class="py-20 bg-gradient-to-br from-cream-50 to-light-peach-50">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-brown-800 mb-4">Про студію</h2>
+          <p class="text-xl text-brown-600">
+            📍Геолокація:
+            Центр м. Івано-Франківськ, вул. Дністровська, 45 (ТЦ Глобус, 3 поверх, 22 офіс).  
+            <br><br>
+            MALIRA VOCAL STUDIOS - це місце, де кожен може розкрити свій унікальний голос у затишній, підтримуючій атмосфері і засяяти яскраво. Тут звучить
+            душа!❤️
+          </p>
+        </div>
+        <!-- Відео YouTube Shorts --> 
+        <div class="flex justify-center mt-12 mb-8">
+          <div class="w-full max-w-[420px] rounded-2xl overflow-hidden shadow-xl">
+            <iframe 
+                width="100%" 
+                height="500"
+                src="https://www.youtube.com/embed/HCHA7pD_Iao"
+                title="YouTube video player" 
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                style="border-radius: 16px;">
+            </iframe>
+          </div>
+        </div>
+         </div>
+        </section>
+
+  <!-- === Окрема секція: Формати / Переваги навчання (ПК версія — прихована на мобільних) === -->
+  <section id="formats" class="hidden md:block py-20 bg-gradient-to-br from-cream-50 to-light-peach-50">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-brown-800 mb-4">Переваги навчання</h2>
+        <p class="text-xl text-brown-600 max-w-2xl mx-auto">
+          Комплексний підхід до розвитку вокальних та музичних навичок для учнів будь-якого віку.
+        </p>
+      </div>
+            <div class="hidden md:grid md:grid-cols-3 gap-8">
+          <!-- Індивідуальний підхід -->
+          <div class="card-hover bg-gradient-to-br from-beige-100 to-powder-100 p-8 rounded-xl shadow-lg text-center border border-beige-200">
+            <div class="text-4xl mb-4">🎯</div>
+            <h3 class="text-xl font-semibold mb-4 text-brown-800">Індивідуальний підхід до кожного учня</h3>
+            <p class="text-brown-600"> Програма базується на сучасних новітніх методиках, підтримці у кожному етапі незалежно від рівня підготовки. Для дорослих та дітей віком від 5 р.;</p>
+          </div>
+
+          <!-- Два формати навчання -->
+          <div class="card-hover bg-gradient-to-br from-light-beige-100 to-light-brown-100 p-8 rounded-xl shadow-lg text-center border border-light-brown-200">
+            <div class="text-4xl mb-4">🌍</div>
+            <h3 class="text-xl font-semibold mb-4 text-brown-800">Два формати навчання</h3>
+            <p class="text-brown-600">Онлайн та офлайн у м. Івано-Франківськ</p>
+          </div>
+
+          <!-- Уроки гри на фортепіано (перенесено сюди, в центр) -->
+          <div class="card-hover bg-gradient-to-br from-powder-100 to-beige-100 p-8 rounded-xl shadow-lg text-center border border-powder-200">
+            <div class="text-4xl mb-4">🎹</div>
+            <h3 class="text-xl font-semibold mb-2 text-brown-800">Уроки гри на фортепіано</h3>
+            <p class="text-brown-600">Базова теорія музики, техніка гри та розвиток моторики і координації рук. Читка з листа та акомпанемент</p>
+          </div>
+
+          <!-- Запис авторських пісень -->
+          <div class="card-hover bg-gradient-to-br from-powder-100 to-beige-100 p-8 rounded-xl shadow-lg text-center border border-powder-200 md:col-span-3 md:max-w-md md:mx-auto">
+            <div class="text-4xl mb-4">🎵</div>
+            <h3 class="text-xl font-semibold mb-4 text-brown-800">Авторська пісня «під ключ»:</h3>
+            <p class="text-brown-600">Співпрацюємо з професійною сонграйтеркою Лірушою, яка допоможе вам у написанні авторських пісень</p>
+            <!-- Студійний запис -->
+            <div class="card-hover bg-gradient-to-br from-beige-100 to-powder-100 p-8 rounded-xl shadow-lg text-center border border-beige-200 md:col-span-3 md:max-w-md md:mx-auto">
+              <div class="text-4xl mb-4">🎙️</div>
+              <h3 class="text-xl font-semibold mb-4 text-brown-800">Студійний запис</h3>
+              <p class="text-brown-600">Звукозапис вокалу та інструментів, аранжування, зведення та мастеринг.</p>
+            </div>
+          
+        </div>
+      </div>
+    </section>
+  <!-- === Мобільна версія (тільки мобілка) — з акцентними ефектами на заголовках та підсвіткою === -->
+  <section id="formats-mobile" class="md:hidden py-12 bg-gradient-to-br from-cream-50 to-light-peach-50">
+    <div class="container mx-auto px-4">
+
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-bold text-brown-800 mb-3">Переваги навчання</h2>
+        <p class="text-base text-brown-600 max-w-md mx-auto">
+          Комплексний підхід до розвитку вокальних та музичних навичок для учнів будь-якого віку.
+        </p>
+      </div>
+
+      <!-- 2×2 GRID -->
+      <div class="grid grid-cols-2 gap-4">
+
+        <!-- 1 -->
+        <div class="mobile-card p-4 rounded-xl shadow-md text-center border border-beige-300 
+                    bg-gradient-to-br from-beige-100 to-powder-100 flex flex-col">
+          <div class="text-3xl mb-2">🎯</div>
+          <h3 class="highlight-title font-bold text-sm text-brown-800 mb-2 leading-tight opacity-0 translate-y-4">
+            Індивідуальний підхід до кожного учня
+          </h3>
+          <p class="text-xs text-brown-600 leading-tight">
+            Програма базується на сучасних новітніх методиках, підтримці у кожному етапі незалежно від рівня підготовки. Для дорослих та дітей віком від 5 р.;
+          </p>
+        </div>
+
+        <!-- 2 -->
+        <div class="mobile-card p-4 rounded-xl shadow-md text-center border border-light-brown-300 
+                    bg-gradient-to-br from-light-beige-100 to-light-brown-100 flex flex-col">
+          <div class="text-3xl mb-2">🌍</div>
+          <h3 class="highlight-title font-bold text-sm text-brown-800 mb-2 leading-tight opacity-0 translate-y-4">
+            Два формати навчання
+          </h3>
+          <p class="text-xs text-brown-600 leading-tight">
+            Онлайн та офлайн у м. Івано-Франківськ
+          </p>
+        </div>
+
+        <!-- 3 -->
+        <div class="mobile-card p-4 rounded-xl shadow-md text-center border border-powder-300 
+                    bg-gradient-to-br from-powder-100 to-beige-100 flex flex-col">
+          <div class="text-3xl mb-2">🎹</div>
+          <h3 class="highlight-title font-bold text-sm text-brown-800 mb-2 leading-tight opacity-0 translate-y-4">
+            Уроки гри на фортепіано
+          </h3>
+          <p class="text-xs text-brown-600 leading-tight">
+            Базова теорія музики, техніка гри та розвиток моторики і координації рук. Читка з листа та акомпанемент
+          </p>
+        </div>
+
+        <!-- 4 -->
+        <div class="mobile-card p-4 rounded-xl shadow-md text-center border border-powder-300 
+                    bg-gradient-to-br from-powder-100 to-beige-100 flex flex-col">
+          <div class="text-3xl mb-2">🎵</div>
+          <h3 class="highlight-title font-bold text-sm text-brown-800 mb-2 leading-tight opacity-0 translate-y-4">
+            Авторська пісня «під ключ»:
+          </h3>
+          <p class="text-xs text-brown-600 leading-tight mb-2">
+            Співпрацюємо з професійною сонграйтеркою Лірушою, яка допоможе вам у написанні авторських пісень
+          </p>
+
+          <div class="mobile-card-inner mt-3 p-3 rounded-lg shadow-sm border border-beige-200 
+                      bg-gradient-to-br from-beige-100 to-powder-100">
+            <div class="text-2xl mb-1">🎙️</div>
+            <h4 class="highlight-title font-bold text-sm text-brown-800 mb-1 leading-tight opacity-0 translate-y-4">
+              Студійний запис
+            </h4>
+            <p class="text-xs text-brown-600 leading-tight">
+              Звукозапис вокалу та інструментів, аранжування, зведення та мастеринг.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Ефекти -->
+      <style>
+        .mobile-card, .mobile-card-inner {
+          transition: all 0.3s ease;
+        }
+        .mobile-card:hover, .mobile-card:active {
+          transform: translateY(-3px);
+          box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+          border-color: #A9745B;
+        }
+        .mobile-card-inner:hover, .mobile-card-inner:active {
+          transform: scale(1.03);
+          box-shadow: 0 6px 12px rgba(0,0,0,0.10);
+          border-color: #A9745B;
+        }
+
+        /* Анімація висування заголовків */
+        .highlight-title {
+          transition: all 0.5s ease-out;
+        }
+        .highlight-title.active {
+          opacity: 1 !important;
+          transform: translateY(0) !important;
+          text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+        }
+
+        /* Підсвітка блоків при появі */
+        .mobile-card.active, .mobile-card-inner.active {
+          box-shadow: 0 8px 20px rgba(169,116,91,0.25);
+          border-color: #A9745B;
+        }
+
+        @media (max-width: 380px) {
+          #formats-mobile h3, #formats-mobile h4 { font-size: 0.82rem; }
+          #formats-mobile p { font-size: 0.72rem; }
+        }
+      </style>
+
+      <!-- Intersection Observer для заголовків та блоків -->
+      <script>
+        const observerOptions = {
+          root: null,
+          rootMargin: "0px",
+          threshold: 0.3
+        };
+
+        const observerCallback = (entries) => {
+          entries.forEach(entry => {
+            if(entry.isIntersecting){
+              entry.target.classList.add('active');
+            }
+          });
+        };
+
+        const observer = new IntersectionObserver(observerCallback, observerOptions);
+        document.querySelectorAll('#formats-mobile .highlight-title, #formats-mobile .mobile-card, #formats-mobile .mobile-card-inner')
+                .forEach(el => observer.observe(el));
+      </script>
+
+    </div>
+  </section>
+
+
+
+
+  <section id="individual" class="py-16 bg-cream-50">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-brown-900 mb-4">
+        Працюємо індивідуально з кожним
+      </h2>
+      <p class="text-base sm:text-lg text-brown-700 mb-10 max-w-2xl mx-auto">
+        Кожен учень отримує персональний підхід для розвитку голосу, техніки та сценічної впевненості.
+      </p>
+
+      <div class="max-w-3xl mx-auto grid gap-6">
+        <!-- Блок 1: Техніка -->
+        <div class="flex items-start gap-4 p-4 sm:p-6 bg-white rounded-2xl shadow-md border border-cream-200 hover:shadow-lg transition-shadow">
+          <div class="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-tr from-peach-400 to-light-brown-400 text-white flex items-center justify-center font-bold text-base sm:text-lg">
+            1
+          </div>
+          <div class="text-left">
+            <h3 class="text-lg sm:text-xl font-semibold text-brown-900 mb-1">🌬️ Основи голосу та дихання</h3>
+            <p class="text-brown-700 text-sm sm:text-base">
+              Техніка дихання, розігрів голосу, розвиток діапазону та сили голосу.
+            </p>
+          </div>
+        </div>
+
+        <!-- Блок 2: Репертуар -->
+        <div class="flex items-start gap-4 p-4 sm:p-6 bg-white rounded-2xl shadow-md border border-light-beige-200 hover:shadow-lg transition-shadow">
+          <div class="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-tr from-soft-teal-400 to-light-amber-400 text-white flex items-center justify-center font-bold text-base sm:text-lg">
+            2
+          </div>
+          <div class="text-left">
+            <h3 class="text-lg sm:text-xl font-semibold text-brown-900 mb-1">🎤 Репертуар та стиль</h3>
+            <p class="text-brown-700 text-sm sm:text-base">
+              Вивчення пісень різних жанрів, розвиток стилю та емоційної подачі.
+            </p>
+          </div>
+        </div>
+
+        <!-- Блок 3: Сценічна майстерність -->
+        <div class="flex items-start gap-4 p-4 sm:p-6 bg-white rounded-2xl shadow-md border border-light-brown-200 hover:shadow-lg transition-shadow">
+          <div class="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-tr from-soft-peach-400 to-cream-400 text-white flex items-center justify-center font-bold text-base sm:text-lg">
+            3
+          </div>
+          <div class="text-left">
+            <h3 class="text-lg sm:text-xl font-semibold text-brown-900 mb-1">🎭 Сценічна майстерність</h3>
+            <p class="text-brown-700 text-sm sm:text-base">
+              Подолання страху сцени, робота з мікрофоном та сценічний рух.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+    <!-- Секція "Викладач" -->
+    <section id="instructor" class="relative w-full py-28 overflow-hidden">
+      <!-- Фонове фото для ПК -->
+      <div class="hidden md:block absolute inset-0 flex justify-center items-center bg-white">
+        <img src="https://i.ibb.co/Y44LTZKY/photo-2025-10-31-21-23-42.jpg" 
+             alt="Ірина Маланюк" 
+             class="w-full h-full object-contain">
+      </div>
+
+      <!-- Контейнер з текстом для ПК -->
+      <div class="hidden md:flex relative z-10 container mx-auto px-6 justify-end">
+        <div class="max-w-lg bg-white/85 backdrop-blur-sm p-10 rounded-2xl shadow-xl border-l-4 border-[#D8A679] text-right">
+          <h2 class="text-5xl font-bold text-[#4B2E1E] mb-4 leading-tight">Ірина Маланюк</h2>
+
+          <div class="space-y-4 text-[#5B4031] text-lg">
+            <p>Вокальний коуч та засновниця Malira Vocal Studios у м. Івано-Франківськ. Маючи вищу музичну освіту та досвід співпраці з провідними фахівцями країни, вона поєднує сучасні науково обґрунтовані методики з індивідуальним підходом до кожного учня.</p>
+          </div>
+
+          <blockquote class="mt-10 p-5 bg-white/90 rounded-xl shadow border-l-4 border-[#E6B08C] inline-block">
+            <p class="text-[#4B2E1E] italic text-lg leading-relaxed"> 
+              Переконана: голос - унікальна сила людини, здатна торкатися душі.
+            </p>
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Версія для мобільних -->
+      <div class="md:hidden relative z-10 container mx-auto px-6 flex flex-col items-center">
+        <!-- Фото для мобільних -->
+        <div class="w-full max-w-md mb-4">
+          <img src="https://i.ibb.co/cXv5s3KT/IMG-5691.jpg"
+               alt="Ірина Маланюк"
+               class="w-full h-auto rounded-2xl shadow-lg object-contain">
+        </div>
+        <!-- Текст -->
+        <div class="w-full max-w-md bg-white/90 p-6 rounded-2xl shadow-xl text-center">
+          <h2 class="text-4xl font-bold text-[#4B2E1E] mb-3 leading-tight">Ірина Маланюк</h2>
+          <div class="space-y-3 text-[#5B4031] text-base">
+            <p>Вокальний коуч та засновниця Malira Vocal Studios у м. Івано-Франківськ. Маючи вищу музичну освіту та досвід співпраці з провідними фахівцями країни, вона поєднує сучасні науково обґрунтовані методики з індивідуальним підходом до кожного учня.</p>
+          </div>
+          <blockquote class="mt-6 p-4 bg-white/90 rounded-xl shadow border-l-4 border-[#E6B08C] inline-block text-base italic text-[#4B2E1E]">
+            Переконана: голос - унікальна сила людини, здатна торкатися душі.
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+
+
+  <section class="py-20 gradient-bg relative">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6 text-brown-900">Що кажуть наші учні</h2>
+
+      <!-- ПК-версія -->
+      <div class="hidden md:grid md:grid-cols-3 gap-8 mt-12">
+        <div class="bg-white bg-opacity-80 p-6 rounded-xl backdrop-blur-sm shadow-lg border border-cream-200">
+          <div class="text-4xl mb-4">⭐️⭐️⭐️⭐️⭐️</div>
+          <p class="mb-4 text-brown-700">"Завжди любила співати, але саме Ірина допомогла мені розкрити мій творчий потенціал і навіть випустити власну авторську пісню!"</p>
+          <p class="font-semibold text-brown-900">- Юля</p>
+        </div>
+        <div class="bg-white bg-opacity-80 p-6 rounded-xl backdrop-blur-sm shadow-lg border border-cream-200">
+          <div class="text-4xl mb-4">⭐️⭐️⭐️⭐️⭐️</div>
+          <p class="mb-4 text-brown-700">"Ходжу на вокал до прекрасної Ірини, бо вона розуміє мене на всі 100 і я її так само!"</p>
+          <p class="font-semibold text-brown-900">- Аліна</p>
+        </div>
+        <div class="bg-white bg-opacity-80 p-6 rounded-xl backdrop-blur-sm shadow-lg border border-cream-200">
+          <div class="text-4xl mb-4">⭐️⭐️⭐️⭐️⭐️</div>
+          <p class="mb-4 text-brown-700">"Дуже зручно, що можна займатися і онлайн, і офлайн! Завдяки цьому я ніколи не пропускаю улюблені заняття, навіть коли у мене насичений графік"</p>
+          <p class="font-semibold text-brown-900">- Дарія</p>
+        </div>
+      </div>
+
+      <!-- Мобільна версія -->
+      <div class="md:hidden mt-8 relative">
+        <div id="reviewsMobile" class="flex overflow-x-auto gap-4 scroll-smooth pb-4">
+          <div class="flex-shrink-0 w-72 bg-white bg-opacity-80 p-6 rounded-xl backdrop-blur-sm shadow-lg border border-cream-200">
+            <div class="text-4xl mb-4">⭐️⭐️⭐️⭐️⭐️</div>
+            <p class="mb-4 text-brown-700">"Завжди любила співати, але саме Ірина допомогла мені розкрити мій творчий потенціал і навіть випустити власну авторську пісню!"</p>
+            <p class="font-semibold text-brown-900">- Юля</p>
+          </div>
+          <div class="flex-shrink-0 w-72 bg-white bg-opacity-80 p-6 rounded-xl backdrop-blur-sm shadow-lg border border-cream-200">
+            <div class="text-4xl mb-4">⭐️⭐️⭐️⭐️⭐️</div>
+            <p class="mb-4 text-brown-700">"Ходжу на вокал до прекрасної Ірини, бо вона розуміє мене на всі 100 і я її так само!"</p>
+            <p class="font-semibold text-brown-900">- Аліна</p>
+          </div>
+          <div class="flex-shrink-0 w-72 bg-white bg-opacity-80 p-6 rounded-xl backdrop-blur-sm shadow-lg border border-cream-200">
+            <div class="text-4xl mb-4">⭐️⭐️⭐️⭐️⭐️</div>
+            <p class="mb-4 text-brown-700">"Дуже зручно, що можна займатися і онлайн, і офлайн! Завдяки цьому я ніколи не пропускаю улюблені заняття, навіть коли у мене насичений графік"</p>
+            <p class="font-semibold text-brown-900">- Дарія</p>
+          </div>
+        </div>
+
+        <!-- Кнопки -->
+        <button id="prevBtn" class="absolute left-0 top-1/2 transform -translate-y-1/2 z-10 bg-powder-400 text-brown-900 p-3 rounded-full shadow-lg hover:bg-powder-300 transition-colors">
+          &#10094;
+        </button>
+        <button id="nextBtn" class="absolute right-0 top-1/2 transform -translate-y-1/2 z-10 bg-powder-400 text-brown-900 p-3 rounded-full shadow-lg hover:bg-powder-300 transition-colors">
+          &#10095;
+        </button>
+      </div>
+    </div>
+
+    <!-- Скрипт для гортання мобільних відгуків -->
+    <script>
+      const reviewsMobile = document.getElementById('reviewsMobile');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+
+      nextBtn.addEventListener('click', () => {
+        reviewsMobile.scrollBy({ left: 300, behavior: 'smooth' });
+      });
+
+      prevBtn.addEventListener('click', () => {
+        reviewsMobile.scrollBy({ left: -300, behavior: 'smooth' });
+      });
+    </script>
+  </section>
+
+    <!-- Gift Certificates -->
+  <section id="gift" class="relative py-16 overflow-hidden">
+
+    <!-- ПК: фото зліва, текст справа залишаємо -->
+    <div class="container mx-auto px-6 max-w-6xl relative z-10 flex flex-col md:flex-row items-center md:items-start gap-8">
+      <!-- Ліва колонка: Фото (ПК) -->
+      <div class="w-full md:w-1/2 hidden md:block">
+        <div class="relative w-full h-[450px] rounded-2xl overflow-hidden shadow-lg">
+          <img src="https://i.ibb.co/C54j6hBd/IMG-5451.jpg" 
+               alt="Подарункові сертифікати" 
+               class="w-full h-full object-cover">
+        </div>
+      </div>
+
+      <!-- Права колонка: Текст -->
+      <div class="w-full md:w-1/2 flex flex-col justify-center gap-4">
+        <h2 class="text-3xl md:text-4xl font-bold mb-2 text-[var(--brown)] drop-shadow-lg leading-tight">
+          🎁 Подарункові сертифікати
+        </h2>
+        <p class="text-base md:text-lg mb-2 text-[var(--brown)] drop-shadow-md leading-relaxed">
+          Подаруйте близьким натхнення, музику та нові можливості!  
+          Сертифікат на урок вокалу чи гри на фортепіано — ідеальний подарунок для будь-якої нагоди.
+        </p>
+
+        <h3 class="text-xl md:text-2xl font-semibold mb-1 text-[var(--brown)] leading-snug">Виберіть формат сертифіката:</h3>
+        <ul class="list-disc list-inside text-base md:text-lg text-[var(--brown)] space-y-1 mb-3">
+          <li>🎤 Уроки вокалу</li>
+          <li>🎹 Заняття з гри на фортепіано</li>
+          <li>💫 Сертифікати доступні на 1, 4 чи 8 занять</li>
+        </ul>
+
+        <p class="text-sm md:text-base mb-4 text-[var(--brown)] leading-relaxed">
+          Сертифікат оформлюється в елегантному дизайні, доступний у <strong>паперовому</strong> або <strong>електронному</strong> форматі.
+        </p>
+
+        <!-- Кнопка -->
+        <a href="https://t.me/iramalaniuk" target="_blank"
+           class="pulse-button inline-block bg-[var(--brown)] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#5C4033] transition w-full md:w-auto text-center">
+          💝 Придбати сертифікат
+        </a>
+      </div>
+    </div>
+
+    <!-- Мобільна версія -->
+    <style>
+    @media (max-width: 767px) {
+      #gift {
+        background-image: url('https://i.ibb.co/wNnpBvn3/image.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 5rem 1.5rem;
+        position: relative;
+      }
+
+      #gift .md\\:block { display: none; }
+
+      #gift .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 2rem 1.5rem;
+        border-radius: 1rem;
+        background: linear-gradient(to top, rgba(0,0,0,0.25), rgba(0,0,0,0));
+      }
+
+      #gift h2,
+      #gift h3,
+      #gift p,
+      #gift ul li {
+        color: #FFF5E1;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+        margin-bottom: 0.5rem;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeUp 0.8s forwards;
+      }
+
+      #gift h2 { font-size: 2.2rem; line-height: 1.2; animation-delay: 0.2s; }
+      #gift h3 { font-size: 1.4rem; line-height: 1.3; animation-delay: 0.4s; }
+      #gift p, #gift ul li { font-size: 1.05rem; line-height: 1.6; animation-delay: 0.6s; }
+
+      #gift .pulse-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-top: 1rem;
+        padding: 0.9rem 0;
+        font-size: 1.1rem;
+        animation: fadeUp 0.8s forwards;
+        animation-delay: 0.8s;
+      }
+
+      @keyframes fadeUp {
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+    </style>
+
+
+  </section>
+  
+  <!-- Секція прайсів та пакетних занять -->
+  <section id="pricing" class="py-20 bg-powder-50">
+    <div class="container mx-auto px-6">
+      <!-- Заголовок -->
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-brown-800 mb-4 border-b-4 border-brown-800 inline-block pb-2">
+          ПРАЙС
+        </h2>
+      </div>
+
+      <!-- ПК-версія -->
+      <div class="hidden md:grid md:grid-cols-3 gap-6">
+        <!-- Індивідуальні заняття -->
+        <div class="card-hover border-2 border-accent shadow-xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center hover:scale-105 transition-transform">
+          <div class="text-4xl mb-4">🎤</div>
+          <h3 class="text-2xl font-semibold text-brown-800 mb-4">Індивідуальне заняття з вокалу для дорослих</h3>
+          <div class="bg-accent text-brown-800 py-3 px-6 rounded-full inline-block mb-4 font-bold text-lg shadow-md">
+            600 грн
+          </div>
+          <p class="text-brown-700 text-sm">(разове — 55 хв)</p>
+        </div>
+
+        <div class="card-hover border-2 border-accent shadow-xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center hover:scale-105 transition-transform">
+          <div class="text-4xl mb-4">🧒</div>
+          <h3 class="text-2xl font-semibold text-brown-800 mb-4">Індивідуальне заняття з вокалу для дітей</h3>
+          <div class="bg-accent text-brown-800 py-3 px-6 rounded-full inline-block mb-4 font-bold text-lg shadow-md">
+            500 грн
+          </div>
+          <p class="text-brown-700 text-sm">(разове — 45 хв)</p>
+        </div>
+
+        <div class="card-hover border-2 border-accent shadow-xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center hover:scale-105 transition-transform">
+          <div class="text-4xl mb-4">🎹</div>
+          <h3 class="text-2xl font-semibold text-brown-800 mb-4">Індивідуальне заняття з фортепіано</h3>
+          <div class="bg-accent text-brown-800 py-3 px-6 rounded-full inline-block mb-4 font-bold text-lg shadow-md">
+            500 грн
+          </div>
+          <p class="text-brown-700 text-sm">(разове — 55 хв)</p>
+        </div>
+      </div>
+
+      <div class="hidden md:grid md:grid-cols-2 gap-8 mt-16">
+        <!-- Абонементи -->
+        <div class="card-hover border-2 border-accent shadow-2xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl hover:scale-105 transition-transform">
+          <div class="text-4xl mb-4">🎤</div>
+          <h4 class="text-2xl font-semibold text-brown-800 mb-4">Абонементна система на вокал:</h4>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">4 заняття — 2160 грн</p>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">8 занять — 4080 грн</p>
+        </div>
+
+        <div class="card-hover border-2 border-accent shadow-2xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl hover:scale-105 transition-transform">
+          <div class="text-4xl mb-4">🎹</div>
+          <h4 class="text-2xl font-semibold text-brown-800 mb-4">Абонементна система на фортепіано</h4>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">4 заняття — 1900 грн</p>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">8 занять — 3600 грн</p>
+        </div>
+      </div>
+
+      <!-- Мобільні кнопки -->
+      <div class="md:hidden text-center mb-6">
+        <p class="text-brown-800 mb-2 font-medium text-sm">Натисніть на кнопку, щоб побачити прайс</p>
+        <div class="flex justify-center gap-4">
+          <button id="btnSingle" class="border-2 border-brown-800 bg-white text-brown-800 px-4 py-2 rounded-full font-semibold w-1/2 hover:bg-brown-100 transition-colors">
+            Разові заняття
+          </button>
+          <button id="btnSubscription" class="border-2 border-brown-800 bg-white text-brown-800 px-4 py-2 rounded-full font-semibold w-1/2 hover:bg-brown-100 transition-colors">
+            Абонементи
+          </button>
+        </div>
+      </div>
+
+      <!-- Мобільні прайси -->
+      <div id="singleLessons" class="grid gap-6 md:hidden" style="display: none;">
+        <div class="card-hover border-2 border-accent shadow-xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">🎤</div>
+          <h3 class="text-2xl font-semibold text-brown-800 mb-4">Індивідуальне заняття з вокалу для дорослих</h3>
+          <div class="bg-accent text-brown-800 py-3 px-6 rounded-full inline-block mb-4 font-bold text-lg shadow-md">
+            600 грн
+          </div>
+          <p class="text-brown-700 text-sm">(разове — 55 хв)</p>
+        </div>
+        <div class="card-hover border-2 border-accent shadow-xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">🧒</div>
+          <h3 class="text-2xl font-semibold text-brown-800 mb-4">Індивідуальне заняття з вокалу для дітей</h3>
+          <div class="bg-accent text-brown-800 py-3 px-6 rounded-full inline-block mb-4 font-bold text-lg shadow-md">
+            500 грн
+          </div>
+          <p class="text-brown-700 text-sm">(разове — 45 хв)</p>
+        </div>
+        <div class="card-hover border-2 border-accent shadow-xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">🎹</div>
+          <h3 class="text-2xl font-semibold text-brown-800 mb-4">Індивідуальне заняття з фортепіано</h3>
+          <div class="bg-accent text-brown-800 py-3 px-6 rounded-full inline-block mb-4 font-bold text-lg shadow-md">
+            500 грн
+          </div>
+          <p class="text-brown-700 text-sm">(разове — 55 хв)</p>
+        </div>
+      </div>
+
+      <div id="subscriptions" class="grid gap-8 md:hidden mt-4" style="display: none;">
+        <div class="card-hover border-2 border-accent shadow-2xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">🎤</div>
+          <h4 class="text-2xl font-semibold text-brown-800 mb-4">Абонементна система на вокал:</h4>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">4 заняття — 2160 грн</p>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">8 занять — 4080 грн</p>
+        </div>
+        <div class="card-hover border-2 border-accent shadow-2xl bg-gradient-to-b from-white/80 to-white/60 p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">🎹</div>
+          <h4 class="text-2xl font-semibold text-brown-800 mb-4">Абонементна система на фортепіано</h4>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">4 заняття — 1900 грн</p>
+          <p class="text-brown-700 text-lg mb-2 font-bold text-accent">8 занять — 3600 грн</p>
+        </div>
+      </div>
+
+      <p class="text-center text-brown-700 mt-12 text-lg">Рекомендація студії: найкращий результат досягається при заняттях 2 рази на тиждень.</p>
+    </div>
+
+    <!-- JS для мобільних кнопок -->
+    <script>
+      if (window.innerWidth < 768) {
+        const btnSingle = document.getElementById('btnSingle');
+        const btnSubscription = document.getElementById('btnSubscription');
+        const singleLessons = document.getElementById('singleLessons');
+        const subscriptions = document.getElementById('subscriptions');
+
+        singleLessons.style.display = 'none';
+        subscriptions.style.display = 'none';
+
+        btnSingle.addEventListener('click', () => {
+          if (singleLessons.style.display === 'grid') {
+            singleLessons.style.display = 'none';
+          } else {
+            singleLessons.style.display = 'grid';
+            subscriptions.style.display = 'none';
+          }
+        });
+
+        btnSubscription.addEventListener('click', () => {
+          if (subscriptions.style.display === 'grid') {
+            subscriptions.style.display = 'none';
+          } else {
+            subscriptions.style.display = 'grid';
+            singleLessons.style.display = 'none';
+          }
+        });
+      }
+    </script>
+  </section>
+
+
+  
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto text-center">
+          <!-- Заголовок -->
+          <h2 class="text-4xl sm:text-5xl font-extrabold text-[#4B2E1E] mb-4 leading-tight">
+            Готові розкрити свій вокальний потенціал?
+          </h2>
+          <!-- Підзаголовок -->
+          <p class="text-lg sm:text-xl text-[#7A5A44] mb-8">
+            Заповніть форму — і ми зв’яжемося з вами!
+          </p>
+          <!-- Кнопка -->
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScjrsLFp9Ksm85p1scgDaxnYfxTanrbK6-YGL0DvCKW2hMRDQ/viewform?usp=publish-editor" 
+             target="_blank" 
+             class="inline-block bg-[#E08E79] hover:bg-[#5C4033] text-white font-bold px-8 py-4 rounded-full text-lg transition-transform transform hover:scale-105 shadow-lg pulse-button">
+            🚀 Записатися на пробний урок <span class="ml-2">➡️</span>
+          </a>
+
+
+      <!-- Анімація кнопки -->
+      <style>
+        .pulse-button {
+          animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+          0%, 100% { transform: scale(1); }
+          50% { transform: scale(1.05); }
+        }
+      </style>
+    </section>
+
+<!-- Footer -->
+<footer class="bg-[var(--pudra)] text-[var(--brown)]">
+  <div class="container mx-auto px-6 py-10">
+    <div class="max-w-6xl mx-auto">
+
+      <!-- Верхній ряд: дві колонки ПК, для мобілки стовпці -->
+      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-8">
+
+        <!-- Ліва колонка: Контакти та соцмережі -->
+        <div class="w-full md:w-1/2 flex flex-col md:items-start items-start gap-3 order-1 md:order-1">
+
+          <h4 class="text-lg font-semibold mb-2">Контакти & соцмережі</h4>
+
+          <div class="flex items-center space-x-6 mb-2">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/Malira.Vocal.Studios/" target="_blank" rel="noopener noreferrer"
+               class="flex items-center space-x-2 text-[#C49B7D] hover:text-[#A9745B] transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M7.5 2A5.5 5.5 0 0 0 2 7.5v9A5.5 5.5 0 0 0 7.5 22h9a5.5 5.5 0 0 0 5.5-5.5v-9A5.5 5.5 0 0 0 16.5 2h-9zm0 2h9A3.5 3.5 0 0 1 20 7.5v9A3.5 3.5 0 0 1 16.5 20h-9A3.5 3.5 0 0 1 4 16.5v-9A3.5 3.5 0 0 1 7.5 4zm9.25 2a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+              </svg>
+              <span class="hidden md:inline">Instagram</span>
+            </a>
+
+            <!-- Telegram -->
+            <a href="https://t.me/iramalaniuk" target="_blank" rel="noopener noreferrer"
+               class="flex items-center space-x-2 text-[#C49B7D] hover:text-[#A9745B] transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M9.03 14.68 8.9 18a.75.75 0 0 0 1.16.63l2.58-1.77 3.44 2.52a.75.75 0 0 0 1.17-.48l2.75-13.5a.75.75 0 0 0-1.02-.84L3.3 9.54a.75.75 0 0 0 .06 1.41l5.67 1.75 7.59-4.78-7.59 6.76z"/>
+              </svg>
+              <span class="hidden md:inline">Telegram</span>
+            </a>
+          </div>
+
+          <!-- Телефон -->
+          <div class="text-sm text-[#C49B7D] font-semibold whitespace-nowrap mb-1">
+            <a href="tel:+380686125864" class="hover:text-[#A9745B] transition-colors">
+              Телефон: +380 68 612 5864
+            </a>
+          </div>
+
+          <!-- Локація -->
+          <div class="text-sm text-[#C49B7D] flex items-center space-x-1">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+            </svg>
+            <a href="https://maps.app.goo.gl/GCQqJhFXWXZmibVMA?g_st=ipc" target="_blank" rel="noopener noreferrer" class="hover:text-[#A9745B] transition-colors">
+              Івано-Франківськ, вул. Дністровська, 45
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Права колонка: Швидкі посилання -->
+        <div class="w-full md:w-1/2 order-2 md:order-2">
+          <h4 class="text-lg font-semibold mb-3">Швидкі посилання</h4>
+          <ul class="grid grid-cols-2 gap-y-2 gap-x-6 text-sm">
+            <li><a href="#about" class="hover:text-[var(--brown)] transition-colors">Про студію</a></li>
+            <!-- Єдина кнопка Переваги -->
+            <li><a href="#formats" class="hover:text-[var(--brown)] transition-colors" id="footer-link-formats">Переваги</a></li>
+            <li><a href="#instructor" class="hover:text-[var(--brown)] transition-colors">Викладач</a></li>
+            <li><a href="#gift" class="hover:text-[var(--brown)] transition-colors">Сертифікати</a></li>
+            <li><a href="#pricing" class="hover:text-[var(--brown)] transition-colors">Прайс</a></li>
+            <li><a href="#contact" class="hover:text-[var(--brown)] transition-colors">Контакти</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Роздільник -->
+      <div class="border-t border-[rgba(92,64,51,0.08)] mt-6 pt-6"></div>
+
+      <!-- Нижній ряд: автор та копірайт для ПК -->
+      <div class="hidden md:flex flex-col items-center gap-2 mt-4 text-center">
+        <p class="text-sm text-[var(--brown)]">&copy; 2025 Malira.Vocal.Studios. Всі права захищені.</p>
+        <p class="text-sm">Розробка сайту:
+          <a href="https://t.me/juluja" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center space-x-2 text-[#A9745B] hover:text-[#7a4f3c] transition-colors font-semibold">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M9.03 14.68 8.9 18a.75.75 0 0 0 1.16.63l2.58-1.77 3.44 2.52a.75.75 0 0 0 1.17-.48l2.75-13.5a.75.75 0 0 0-1.02-.84L3.3 9.54a.75.75 0 0 0 .06 1.41l5.67 1.75 7.59-4.78-7.59 6.76z"/>
+            </svg>
+            <span>Yuliia Holobutovska (Telegram @juluja)</span>
+          </a>
+        </p>
+      </div>
+
+      <!-- Нижній ряд для мобільної версії -->
+      <div class="md:hidden flex flex-col items-center gap-2 mt-4 text-center">
+        <p class="text-sm text-[var(--brown)]">&copy; 2025 Malira.Vocal.Studios. Всі права захищені.</p>
+        <p class="text-sm">Розробка сайту:
+          <a href="https://t.me/juluja" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center space-x-2 text-[#A9745B] hover:text-[#7a4f3c] transition-colors font-semibold">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M9.03 14.68 8.9 18a.75.75 0 0 0 1.16.63l2.58-1.77 3.44 2.52a.75.75 0 0 0 1.17-.48l2.75-13.5a.75.75 0 0 0-1.02-.84L3.3 9.54a.75.75 0 0 0 .06 1.41l5.67 1.75 7.59-4.78-7.59 6.76z"/>
+            </svg>
+            <span>Yuliia Holobutovska (Telegram @juluja)</span>
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script>
+const menuButton = document.getElementById('mobile-menu-button');
+const mobileMenu = document.getElementById('mobile-menu');
+menuButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+});
+
+// Робоча кнопка "Переваги" на мобільці та ПК
+const footerLink = document.getElementById('footer-link-formats');
+const mobileSection = document.getElementById('formats-mobile');
+const pcSection = document.getElementById('formats');
+
+footerLink.addEventListener('click', function(e){
+  e.preventDefault();
+  document.querySelectorAll('#footer-link-formats').forEach(el => el.classList.remove('active-link'));
+  footerLink.classList.add('active-link');
+
+  if(window.innerWidth < 768){ // мобільна версія
+    mobileSection.scrollIntoView({behavior: 'smooth'});
+  } else { // ПК
+    pcSection.scrollIntoView({behavior: 'smooth'});
+  }
+});
+</script>
